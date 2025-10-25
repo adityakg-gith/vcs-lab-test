@@ -1,2 +1,4 @@
 This is initial info. echo Initial data entry.
 Second line of data.
+New line for amendment. git commit -am Add temp line
+Second line for amendment.
